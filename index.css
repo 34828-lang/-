@@ -1,0 +1,35 @@
+@import url(https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap);
+@import url('https://fonts.googleapis.com/css2?family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Pattaya&display=swap');
+body {
+
+    background-image: url("image/moon-p3wpym8n6j9boiox.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: cover;
+    background-attachment: fixed;
+
+}
+body{
+    color: rgb(255, 255, 255);
+}
+h1{
+    background-color: rgb(187, 188, 235);
+    font-family: K2D;
+    border-style: dashed;
+    width: 25%;
+}
+ul{
+    background-color: rgb(126, 153, 132);   
+    border-style: dashed;
+    width: 40%;
+}
+header{
+    text-align: left;
+    font-family: Chakra Petch;
+    color: white;
+} 
+main{
+    text-align: left;
+    font-family: Chakra Petch;
+    color: white;
+}                
